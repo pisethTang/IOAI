@@ -1,0 +1,7 @@
+*.pickle
+*.png
+*.pt
+*.pth
+*.parquet
+*.jpg
+*.txt
